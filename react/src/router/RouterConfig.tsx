@@ -9,9 +9,10 @@ import NotFound from "../pages/errors/NotFound";
 
 import PostsPage from "../pages/admin/content/PostsPage";
 import { DashBoard } from "../pages/admin/DashboardPage";
-import { AdminLayout } from "../pages/layouts/AdminLayout";
+// import { AdminLayout } from "../pages/layouts/AdminLayout";
 import { UsersPage } from "../pages/admin/UsersPage";
 import { Settings } from "../pages/admin/content/settings";
+import AdminLayout from "../pages/layouts/AdminLayout";
 
 const router = createBrowserRouter([
   {
@@ -22,44 +23,9 @@ const router = createBrowserRouter([
   { path: "/terms-and-conditions", Component: TermsAndConditionsPage },
   { path: "/privacy-policy", Component: PrivacyPolicyPage },
   { path: "/not-found", Component: NotFound },
-  // {
-  //     path: "/admin",
-  //     element: <AdminLayout />,
-  //     children: [
-  //         {
-  //             index: true,
-  //             element: <DashboardPage />
-  //         },
-  //         {
-  //             path: "dashboard",
-  //             element: <DashboardPage />
-  //         },
-  //         {
-  //             path: "users",
-  //             element: <UsersPage />
-  //         },
-  //         {
-  //             path: "content",
-  //             children: [
-  //                 {
-  //                     path: "posts",
-  //                     element: <PostsPage />
-  //                 }
-  //             ]
-  //         }
-  //     ]
-  // },
-  { path: "*", Component: NotFound },
+  { path: "/admin", element: <AdminLayout /> },
 
-  {
-    path: "admin",
-    element: <AdminLayout />,
-    children: [
-      { path: "dashboard", element: <DashBoard /> },
-      { path: "users", element: <UsersPage /> },
-      { path: "settings", element: <Settings /> },
-    ],
-  },
+  { path: "*", Component: NotFound },
 ]);
 
 const RouterConfig = () => {
