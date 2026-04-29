@@ -3,7 +3,7 @@ import LoginPage from "../pages/auth/LoginPage";
 import RegisterPage from "../pages/auth/RegisterPage";
 import TermsAndConditionsPage from "../pages/TermsAndConditionsPage";
 import PrivacyPolicyPage from "../pages/PrivacyPolicyPage";
-import NotFound from "../pages/errors/NotFound";
+import NotFound, { NotFoundComponent } from "../pages/errors/NotFound";
 
 // import DashboardPage from "../pages/admin/DashboardPage";
 
@@ -13,6 +13,7 @@ import { DashBoard } from "../pages/admin/DashboardPage";
 import { UsersPage } from "../pages/admin/UsersPage";
 import { Settings } from "../pages/admin/content/settings";
 import AdminLayout from "../pages/layouts/AdminLayout";
+import BillCreate from "../pages/BillCreate";
 
 const router = createBrowserRouter([
   {
@@ -23,9 +24,31 @@ const router = createBrowserRouter([
   { path: "/terms-and-conditions", Component: TermsAndConditionsPage },
   { path: "/privacy-policy", Component: PrivacyPolicyPage },
   { path: "/not-found", Component: NotFound },
-  { path: "/admin", element: <AdminLayout /> },
+  {
+    path: "/admin",
+    element: <AdminLayout />,
+    children: [
+      { index: true, element: <>Admin Dashboard</> },
+      {
+        path: "billing",
+        element: <BillCreate/>
+      },
+    ],
+  },
 
-  { path: "*", Component: NotFound },
+  {
+    path: "*",
+    element: (
+      <section>
+        <NotFoundComponent
+          title="Billing Not Available"
+          subtitle="Coming Soon"
+          message="This feature is not implemented yet."
+          showButton={false}
+        />
+      </section>
+    ),
+  },
 ]);
 
 const RouterConfig = () => {

@@ -540,20 +540,19 @@ import { AdminFooter } from "../../components/footer/AdminFooter";
 
 // export default AdminLayout;
 
-
-
-
 export default function AdminLayout() {
   return (
     <>
       <AdminHeader></AdminHeader>
-      <header></header>
-      <section>
-        <AdminSidebar />
-        <section>content</section>
+      <section className="w-full flex flex-col">
+        <div className="w-full flex">
+          <AdminSidebar />
+          <section className="flex w-4/5 items-center justify-center">
+            <Outlet />
+          </section>
+        </div>
         <AdminFooter></AdminFooter>
       </section>
-      
     </>
   );
 }

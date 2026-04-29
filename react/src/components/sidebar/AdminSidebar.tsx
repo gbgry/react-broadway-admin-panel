@@ -1,8 +1,8 @@
 export const AdminSidebar = () => {
   return (
-    <div className="flex h-screen flex-col justify-between border-e border-gray-100 bg-white">
+    <div className="flex flex-col h-screen w-1/ justify-between border-e border-gray-50 bg-gray-100">
       <div className="px-4 py-6">
-        <span className="grid h-10 w-32 place-content-center rounded-lg bg-gray-100 text-xs text-gray-600">
+        <span className="grid h-10 w-32 place-content-center rounded-lg bg-white text-xs text-gray-600">
           Logo
         </span>
 
@@ -10,7 +10,7 @@ export const AdminSidebar = () => {
           <li>
             <a
               href="#"
-              className="block rounded-lg bg-gray-100 px-4 py-2 text-sm font-medium text-gray-700"
+              className="block rounded-lg bg-white px-4 py-2 text-sm font-medium text-gray-700"
             >
               General
             </a>
@@ -18,7 +18,7 @@ export const AdminSidebar = () => {
 
           <li>
             <details className="group [&amp;_summary::-webkit-details-marker]:hidden">
-              <summary className="flex cursor-pointer items-center justify-between rounded-lg px-4 py-2 text-gray-500 hover:bg-gray-100 hover:text-gray-700">
+              <summary className="bg-white flex cursor-pointer items-center justify-between rounded-lg px-4 py-2 text-gray-500 hover:bg-white hover:text-gray-700">
                 <span className="text-sm font-medium"> Teams </span>
 
                 <span className="shrink-0 transition duration-300 group-open:-rotate-180">
@@ -41,7 +41,7 @@ export const AdminSidebar = () => {
                 <li>
                   <a
                     href="#"
-                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
                   >
                     Banned Users
                   </a>
@@ -50,7 +50,7 @@ export const AdminSidebar = () => {
                 <li>
                   <a
                     href="#"
-                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
                   >
                     Calendar
                   </a>
@@ -62,7 +62,7 @@ export const AdminSidebar = () => {
           <li>
             <a
               href="#"
-              className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+              className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
             >
               Billing
             </a>
@@ -71,7 +71,7 @@ export const AdminSidebar = () => {
           <li>
             <a
               href="#"
-              className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+              className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
             >
               Invoices
             </a>
@@ -79,7 +79,7 @@ export const AdminSidebar = () => {
 
           <li>
             <details className="group [&amp;_summary::-webkit-details-marker]:hidden">
-              <summary className="flex cursor-pointer items-center justify-between rounded-lg px-4 py-2 text-gray-500 hover:bg-gray-100 hover:text-gray-700">
+              <summary className="flex cursor-pointer items-center justify-between rounded-lg px-4 py-2 text-gray-500 hover:bg-white hover:text-gray-700 bg-white">
                 <span className="text-sm font-medium"> Account </span>
 
                 <span className="shrink-0 transition duration-300 group-open:-rotate-180">
@@ -102,7 +102,7 @@ export const AdminSidebar = () => {
                 <li>
                   <a
                     href="#"
-                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
                   >
                     Details
                   </a>
@@ -111,7 +111,7 @@ export const AdminSidebar = () => {
                 <li>
                   <a
                     href="#"
-                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+                    className="block rounded-lg px-4 py-2 text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
                   >
                     Security
                   </a>
@@ -120,7 +120,7 @@ export const AdminSidebar = () => {
                 <li>
                   <a
                     href="#"
-                    className="w-full rounded-lg px-4 py-2 [text-align:inherit] text-sm font-medium text-gray-500 hover:bg-gray-100 hover:text-gray-700"
+                    className="w-full rounded-lg px-4 py-1 [text-align:inherit] text-sm font-medium text-gray-500 bg-white hover:text-gray-700"
                   >
                     Logout
                   </a>
@@ -131,10 +131,10 @@ export const AdminSidebar = () => {
         </ul>
       </div>
 
-      <div className="sticky inset-x-0 bottom-0 border-t border-gray-100">
+      <div className="sticky inset-x-0 bottom-0 border-t border-gray-50">
         <a
           href="#"
-          className="flex items-center gap-2 bg-white p-4 hover:bg-gray-50"
+          className="flex items-center gap-2 bg-white p-4 hover:bg-white"
         >
           <img
             alt=""
