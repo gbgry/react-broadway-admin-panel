@@ -1,9 +1,9 @@
 import {
   useState,
-  type Dispatch,
-  type SetStateAction,
+
   type BaseSyntheticEvent,
 } from "react";
+import { useOrderContext } from "../../lib/hooks/useOrder";
 
 export interface IBillSingleRowData {
   product: string;
@@ -14,17 +14,17 @@ export interface IBillSingleRowData {
 
 export interface ISingleRowBill {
   // row: IBillSingleRowData;
-  billRows: Array<IBillSingleRowData>;
-  setBillRows: Dispatch<SetStateAction<Array<IBillSingleRowData>>>;
+  // setBillRows: Dispatch<SetStateAction<Array<IBillSingleRowData>>>;
   idx: number;
-  removeEvent: (idx: number) => void;
+  
 }
 export const SingleRowBill = ({
-  billRows,
-  setBillRows,
+  
   idx,
-  removeEvent,
+ 
 }: Readonly<ISingleRowBill>) => {
+  const {handleRemoveRowButtonClick,billRows} =useOrderContext();
+
   const [row, setRow] = useState<IBillSingleRowData>(billRows[idx]);
 
 
@@ -63,7 +63,8 @@ export const SingleRowBill = ({
           type="button"
           onClick={(e: BaseSyntheticEvent) => {
             e.preventDefault();
-            removeEvent(idx);
+            handleRemoveRowButtonClick(idx)
+            
           }}
           className="w-10 text-white bg-red-800 rounded-full flex justify-center items-center"
         >

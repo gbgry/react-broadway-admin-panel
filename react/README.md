@@ -94,3 +94,14 @@ export default defineConfig([
 
 ### Props
 -any value passed to a child component
+
+
+### Context
+- Declaration
+- Defination (Development/logic)
+-Consumption (usages)
+
+### Redux
+- Declaration (Store)
+-Defination (Reducer)
+-Consumption (Usages/selector/listener)

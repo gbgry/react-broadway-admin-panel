@@ -14,6 +14,7 @@ import { UsersPage } from "../pages/admin/UsersPage";
 import { Settings } from "../pages/admin/content/settings";
 import AdminLayout from "../pages/layouts/AdminLayout";
 import BillCreate from "../pages/BillCreate";
+import OrderProvider from "../lib/provider/OrderProvider";
 
 const router = createBrowserRouter([
   {
@@ -31,7 +32,11 @@ const router = createBrowserRouter([
       { index: true, element: <>Admin Dashboard</> },
       {
         path: "billing",
-        element: <BillCreate/>
+        element: (
+          <OrderProvider>
+            <BillCreate />
+          </OrderProvider>
+        ),
       },
     ],
   },
